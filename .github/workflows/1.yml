@@ -1,4 +1,4 @@
-name: HashFiles Demo
+name: HashFilesDemo
 on: workflow_dispatch
 jobs:
   demo:
